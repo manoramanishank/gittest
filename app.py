@@ -7,6 +7,6 @@ def lambda_handler(event, context):
     ImageId='ami-096ef200a877f36af',
     InstanceType='t2.micro',
     MinCount=2,
-    MaxCount=10
+    MaxCount=1
   )
 print('server created   ')
